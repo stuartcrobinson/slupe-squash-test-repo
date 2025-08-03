@@ -1,0 +1,1 @@
+# slupe-squash-test-repo
